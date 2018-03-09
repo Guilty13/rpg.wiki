@@ -38,9 +38,13 @@ Stealth (vs goblins, vs humans, vs dragons) - бонус к драке или с
 Lockpick - открытие замка
 
 Anatomy (goblins',humans',dragons') - бонус к драке
+Medicine - лечение ранений
 
 ?Luck - получиние других бонусов ( к примеру в сундуке не слиток серебра, а слиток золота)
 
 Beast pets (wolves, boars) - скилл для охотника с животными
 
 ?Poisons - комбинация алхимии и оружия (мб ещё анатомии)
+
+?Survival - умение готовить еду в лесу
+
