@@ -12,6 +12,7 @@ Reaction - в драке уворот от чего-либо
 Speed - догнать кого-то
 
 *Communication (Leadership/Charm) - уговорить продавца дать книжку дешевле
+Musical/Trick skills / Voice - развлечь ребят и получить их репутацию
 
 ?Status/Fame - пойти драться с драконом с ребятами из деревни
 
